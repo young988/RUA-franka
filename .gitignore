@@ -1,0 +1,16 @@
+# Upstream repo (clone separately: https://github.com/terminalworld/OpenRUA.git)
+OpenRUA/
+
+# OpenRUA runtime artifacts & caches
+.openrua/
+__pycache__/
+*.py[cod]
+*.log
+
+# Large outputs / datasets / media
+*.mp4
+*.mcap
+*.bag
+*.db3
+*.ply
+*.pcd
