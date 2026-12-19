@@ -1,8 +1,9 @@
-# Upstream repo (clone separately: https://github.com/terminalworld/OpenRUA.git)
-OpenRUA/
+# Upstream repos (clone separately under each framework dir)
+openrua/upstream/
 
 # OpenRUA runtime artifacts & caches
 .openrua/
+openrua/sim-demo/runs/
 __pycache__/
 *.py[cod]
 *.log
